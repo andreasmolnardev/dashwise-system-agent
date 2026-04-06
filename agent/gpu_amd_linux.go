@@ -13,8 +13,8 @@ import (
 	"sync"
 	"time"
 
+	"github.com/henrygd/beszel/agent/system"
 	"github.com/henrygd/beszel/agent/utils"
-	"github.com/henrygd/beszel/internal/entities/system"
 )
 
 var amdgpuNameCache = struct {

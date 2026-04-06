@@ -10,7 +10,7 @@ import (
 	"unsafe"
 
 	"github.com/ebitengine/purego"
-	"github.com/henrygd/beszel/internal/entities/system"
+	"github.com/henrygd/beszel/agent/system"
 )
 
 // NVML constants and types

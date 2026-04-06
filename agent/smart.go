@@ -18,8 +18,8 @@ import (
 	"sync"
 	"time"
 
+	"github.com/henrygd/beszel/agent/smart"
 	"github.com/henrygd/beszel/agent/utils"
-	"github.com/henrygd/beszel/internal/entities/smart"
 )
 
 // SmartManager manages data collection for SMART devices

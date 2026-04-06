@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/henrygd/beszel/agent/smart"
 	"github.com/henrygd/beszel/agent/utils"
-	"github.com/henrygd/beszel/internal/entities/smart"
 )
 
 // emmcSysfsRoot is a test hook; production value is "/sys".

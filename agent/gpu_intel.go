@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/henrygd/beszel/agent/system"
 	"github.com/henrygd/beszel/agent/utils"
-	"github.com/henrygd/beszel/internal/entities/system"
 )
 
 const (

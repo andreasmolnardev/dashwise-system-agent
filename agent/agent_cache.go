@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/henrygd/beszel/internal/entities/system"
+	"github.com/henrygd/beszel/agent/system"
 )
 
 type systemDataCache struct {
